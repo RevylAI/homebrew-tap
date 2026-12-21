@@ -2,25 +2,25 @@ class Revyl < Formula
   desc "AI-powered mobile app testing CLI"
   homepage "https://revyl.ai"
   license "MIT"
-  version "0.3.82"
+  version "0.3.83"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/RevylAI/revyl-cli/releases/download/v0.3.82/revyl-darwin-arm64"
-      sha256 "45d33cca23fc642f6e85d490e926bc83c1c1f2ab5ca2e9acff1ff3151b5830f1"
+      url "https://github.com/RevylAI/revyl-cli/releases/download/v0.3.83/revyl-darwin-arm64"
+      sha256 "9102952bd8a7c5f83da96b5a74fedad79e8449018c0359a023607a6cceec3884"
     else
-      url "https://github.com/RevylAI/revyl-cli/releases/download/v0.3.82/revyl-darwin-amd64"
-      sha256 "06d9d0c7a3df794c145995612f52bfc29f6bde392126532fb1095a38dc1dfff6"
+      url "https://github.com/RevylAI/revyl-cli/releases/download/v0.3.83/revyl-darwin-amd64"
+      sha256 "d7d22ded082a796f0177a223c545715b4f6d86552e50655b36598bc33d6cfc33"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/RevylAI/revyl-cli/releases/download/v0.3.82/revyl-linux-arm64"
-      sha256 "31801b12bb26dda117ca69a7119a5d9413e409f18e50fff0d839f3365091a67c"
+      url "https://github.com/RevylAI/revyl-cli/releases/download/v0.3.83/revyl-linux-arm64"
+      sha256 "4ff354a11700008928bb46182bb37a86b70cbab3270af1b5f586a781171fd8f3"
     else
-      url "https://github.com/RevylAI/revyl-cli/releases/download/v0.3.82/revyl-linux-amd64"
-      sha256 "355c3d3885358425ee3fccb03d6d2053f8693d38ab01d0b13bbced0ab61ec1f1"
+      url "https://github.com/RevylAI/revyl-cli/releases/download/v0.3.83/revyl-linux-amd64"
+      sha256 "889226963e5f38081e6f64c7bfaa18e601cc14237b5a25532d5808ac7ae787ca"
     end
   end
 
